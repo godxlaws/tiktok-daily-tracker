@@ -1,5 +1,5 @@
 {
-  "updated": "04/12/2026 03:54",
+  "updated": "04/12/2026 17:32",
   "date": "2026-12-04",
   "viral": [
     {
@@ -81,43 +81,30 @@
   ],
   "top5": [
     {
+      "id": "1736093907192153297",
+      "title": "MIGU【ของขวัญฟรี】กล่องที่เป็นมิตรกับสิ่งแวดล้อมย่อยสลายได้ทาง",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1736093907192153297/17360939071921532970.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1736093907192153297",
+      "seller": "MIGU MALL.",
+      "sold": 22862,
+      "total": 105469,
+      "growth": null,
+      "comm": 0.0,
+      "videos": 0,
+      "creators": 0
+    },
+    {
       "id": "1735825734654723791",
       "title": "เซรั่มโสมไฮยา PDRN+ (ขนาด 15 ml )",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1735825734654723791/17358257346547237910.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1735825734654723791",
       "seller": "YerpallThailand",
-      "sold": 262,
-      "total": 93162,
-      "growth": 3.6,
+      "sold": 281,
+      "total": 93443,
+      "growth": 7.2,
       "comm": 0.0,
-      "videos": 503,
-      "creators": 319
-    },
-    {
-      "id": "1736660403858539910",
-      "title": "สครับวีไวท์(ไซด์ใหญ่) 500 กรัม",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1736660403858539910/17366604038585399100.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1736660403858539910",
-      "seller": "CEO V WHITE",
-      "sold": 247,
-      "total": 22957,
-      "growth": -8.9,
-      "comm": 0.0,
-      "videos": 186,
-      "creators": 80
-    },
-    {
-      "id": "1737199627087414999",
-      "title": "[2 แถม 1] รักแร้ 2 กระปุก แถม บูสส้ม 1 กระปุก",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1737199627087414999/17371996270874149990.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1737199627087414999",
-      "seller": "EVE’S CORPORATION",
-      "sold": 221,
-      "total": 7688,
-      "growth": 12.8,
-      "comm": 0.0,
-      "videos": 27,
-      "creators": 19
+      "videos": 496,
+      "creators": 310
     },
     {
       "id": "1738429725504996803",
@@ -125,25 +112,38 @@
       "img": "https://cdn.tabcut.com/dataservice/media/item/1738429725504996803/17384297255049968030.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1738429725504996803",
       "seller": "เจ้าของแบรนด์ พะ พิม",
-      "sold": 218,
-      "total": 5439,
-      "growth": 69.0,
+      "sold": 273,
+      "total": 5712,
+      "growth": 25.2,
       "comm": 0.0,
       "videos": 26,
       "creators": 11
     },
     {
-      "id": "1736885456018245577",
-      "title": "【Bousvc light 1】ถุงคอลัมน์ พลัสหนากันกระแทก บรรจุภัณฑ์กล่องข",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1736885456018245577/17368854560182455770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1736885456018245577",
-      "seller": "Bousvc light",
-      "sold": 18082,
-      "total": 18888,
-      "growth": null,
+      "id": "1735783814374917665",
+      "title": "Christmas Promotion | กดดูตัวเลือก มีหลายตัวเลือก",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1735783814374917665/17357838143749176650.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1735783814374917665",
+      "seller": "Nc store98",
+      "sold": 307,
+      "total": 27075,
+      "growth": 50.5,
       "comm": 0.0,
-      "videos": 0,
-      "creators": 0
+      "videos": 22,
+      "creators": 12
+    },
+    {
+      "id": "1737199627087414999",
+      "title": "[2 แถม 1] รักแร้ 2 กระปุก แถม บูสส้ม 1 กระปุก",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1737199627087414999/17371996270874149990.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1737199627087414999",
+      "seller": "EVE’S CORPORATION",
+      "sold": 220,
+      "total": 7908,
+      "growth": -0.4,
+      "comm": 0.0,
+      "videos": 30,
+      "creators": 20
     }
   ]
 }
