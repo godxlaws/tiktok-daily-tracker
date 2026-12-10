@@ -1,136 +1,141 @@
 {
-  "updated": "09/12/2026 12:21",
-  "date": "2026-12-09",
+  "updated": "10/12/2026 16:14",
+  "date": "2026-12-10",
   "viral": [
     {
-      "id": "1732721051821377515",
-      "title": "HOHOO ไดร์เป่าผม Negative Ion Hair Dryer 3200W อุณหภูมิคงที่",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732721051821377515/17327210518213775150.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732721051821377515",
-      "sold1d": 156,
-      "sold3d": 156,
+      "id": "1732656456749581353",
+      "title": "HAOWU [เซ็ต3ตัว] ชุดชั้นในไร้โครง ฟองน้ำนุ่ม ใส่สบาย เก็บเนื",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732656456749581353/17326564567495813530.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732656456749581353",
+      "sold1d": 290,
+      "sold3d": 290,
       "growth": 3.0
+    },
+    {
+      "id": "1732642762706552594",
+      "title": "ชุดดูแลสุขภาพช่องปาก 6 ชิ้น แปรงขัดซอกฟัน น้ำยาบ้วนปาก 0% แอ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732642762706552594/17326427627065525940.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732642762706552594",
+      "sold1d": 147,
+      "sold3d": 147,
+      "growth": 3.0
+    },
+    {
+      "id": "1732686301703604203",
+      "title": "ไฟพลังงานแสงอาทิตย์ฟลามิงโกสีชมพู, กลางแจ้ง, กันน้ำ, โคมไฟพื",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732686301703604203/17326863017036042030.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732686301703604203",
+      "sold1d": 259,
+      "sold3d": 259,
+      "growth": 3.0
+    }
+  ],
+  "stable": [
+    {
+      "id": "1732630418761286837",
+      "title": "Atipa - Snap Signature Cardigan เสื้อคาร์ดิแกนดีเทลกระดุม AT",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732630418761286837/17326304187612868370.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732630418761286837",
+      "sold1d": 960,
+      "sold3d": 1391,
+      "growth": 2.07
+    },
+    {
+      "id": "1732715304290256716",
+      "title": "สินค้ารับประกัน1ปีCTSKK TX-12 มีดตัดอ้อย มีดตัดอ้อยเหล็กแมงก",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732715304290256716/17327153042902567160.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732715304290256716",
+      "sold1d": 10,
+      "sold3d": 615,
+      "growth": 0.05
+    },
+    {
+      "id": "1732638749851354477",
+      "title": "กระดุมเสื้อคลุม 50 ชิ้น ทรงกลม ทำจากโลหะผสมเงา สไตล์วินเทจ เ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732638749851354477/17326387498513544770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732638749851354477",
+      "sold1d": 15,
+      "sold3d": 410,
+      "growth": 0.11
+    },
+    {
+      "id": "1732579006105945095",
+      "title": "กล่องไฟ CDI 4ขา/5ขา เเต่งเเรง ปรับได้ 12V ใส่รถมอเตอร์ไซค์ทุ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732579006105945095/17325790061059450950.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732579006105945095",
+      "sold1d": 31,
+      "sold3d": 279,
+      "growth": 0.33
+    }
+  ],
+  "peak": [
+    {
+      "id": "1732656388891772867",
+      "title": "ยกกล่อง เยลลี่มาร์เมลโล่ ซูซิปลาแซลมอน โอมากาเสะ แซลมอนซูซิแ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732656388891772867/17326563888917728670.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732656388891772867",
+      "sold1d": 96,
+      "sold3d": 376,
+      "growth": 0.77
     },
     {
       "id": "1732630174345299018",
       "title": "【รุ่นขายดี】BMCITYBM รองเท้าแตะ Flight Feather Eva รองเท้าแตะ",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1732630174345299018/17326301743452990180.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1732630174345299018",
-      "sold1d": 323,
-      "sold3d": 323,
-      "growth": 3.0
+      "sold1d": 85,
+      "sold3d": 408,
+      "growth": 0.62
     },
     {
-      "id": "1732549530411697434",
-      "title": "VEECCI Dot Dot Liner ปากกาสำหรับแต้มกระและไฝบนใบหน้า ธรรมชาต",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732549530411697434/17325495304116974340.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732549530411697434",
-      "sold1d": 197,
-      "sold3d": 197,
-      "growth": 3.0
-    }
-  ],
-  "stable": [
-    {
-      "id": "1732587941595678013",
-      "title": "ตัวป้องกันสายเคเบิลข้อมูล, อเนกประสงค์, ตัวป้องกันสายชาร์จโท",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732587941595678013/17325879415956780130.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732587941595678013",
-      "sold1d": 8,
-      "sold3d": 3165,
-      "growth": 0.01
-    },
-    {
-      "id": "1732612653820380640",
-      "title": "น้ำยาหล่อเย็น HONDA  แท้ศูนย์ 0.5 ลิตร สูตรไม่ต้องผสมน้ำ 1 ข",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732612653820380640/17326126538203806400.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732612653820380640",
-      "sold1d": 46,
-      "sold3d": 422,
-      "growth": 0.33
-    },
-    {
-      "id": "1732780249015092749",
-      "title": "แผ่นต่อขาตั้งมอเตอร์ไซค์ ยางรองขาตั้งรถมอเตอร์ไซค์ กันขาตั้ง",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732780249015092749/17327802490150927490.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732780249015092749",
-      "sold1d": 39,
-      "sold3d": 269,
-      "growth": 0.43
-    },
-    {
-      "id": "1732809377183007808",
-      "title": "กระดาษห่อของขวัญ 50*70cm ห่อเป็นม้วนส่งให้ - สําหรับคริสต์มา",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732809377183007808/17328093771830078080.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732809377183007808",
-      "sold1d": 17,
-      "sold3d": 250,
-      "growth": 0.2
-    }
-  ],
-  "peak": [
-    {
-      "id": "1732575297347814595",
-      "title": "โปรโมชั่น ซื้อ1แถมฟรี1( PS8001 PS1046 PS1046Aไฟฉายคาดศีรษะ ไ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732575297347814595/17325752973478145950.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732575297347814595",
-      "sold1d": 101,
-      "sold3d": 267,
-      "growth": 1.13
+      "id": "1732570865559963640",
+      "title": "จากแบน มัดยาง 25มัด กระบี่  ไม่มีสาร ห่ออาหาร",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732570865559963640/17325708655599636400.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732570865559963640",
+      "sold1d": 81,
+      "sold3d": 314,
+      "growth": 0.77
     }
   ],
   "top5": [
-    {
-      "id": "1735415128309073798",
-      "title": "มอยส์นมเปปไทด์สกาล่า Glass skin moisturizer 7 กรัม",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1735415128309073798/17354151283090737980.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1735415128309073798",
-      "seller": "ScalaShop888",
-      "sold": 303,
-      "total": 14640,
-      "growth": null,
-      "comm": 0.0,
-      "videos": 35,
-      "creators": 21
-    },
     {
       "id": "1736660403858539910",
       "title": "สครับวีไวท์(ไซด์ใหญ่) 500 กรัม",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1736660403858539910/17366604038585399100.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1736660403858539910",
       "seller": "CEO V WHITE",
-      "sold": 208,
-      "total": 24289,
-      "growth": -23.0,
+      "sold": 241,
+      "total": 24530,
+      "growth": 15.9,
       "comm": 0.0,
-      "videos": 179,
-      "creators": 78
+      "videos": 176,
+      "creators": 76
     },
     {
-      "id": "1731007792142125310",
-      "title": "KY5 PRO หูฟังก้านสั้น เบาพิเศษ, ระดับเสียง HiFi เสียงสเตอริโ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1731007792142125310/17310077921421253100.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1731007792142125310",
-      "seller": "KY Tech",
-      "sold": 21647,
-      "total": 548322,
-      "growth": null,
-      "comm": 10.0,
-      "videos": 1,
-      "creators": 1
+      "id": "1738382875272054479",
+      "title": "YERPALL Set ตัดเม็ดสี (เซรั่มสตอ 1 + เซรั่มสตอขาว 1)",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1738382875272054479/17383828752720544790.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1738382875272054479",
+      "seller": "YerpallThailand",
+      "sold": 210,
+      "total": 4768,
+      "growth": 90.9,
+      "comm": 0.0,
+      "videos": 32,
+      "creators": 23
     },
     {
-      "id": "1736081392812590877",
-      "title": "น้ำพริกอามีนา น้ำพริกปลาจิ้งจั้งสูตรโบราณ 230 กรัม. พร้อมส่ว",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1736081392812590877/17360813928125908770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1736081392812590877",
-      "seller": "อามีนา บริษัท แบรนด์ DEENA",
-      "sold": 93,
-      "total": 416,
+      "id": "1738663007971542225",
+      "title": "MIGU【ของขวัญฟรี】SUB สายชาร์จ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1738663007971542225/17386630079715422250.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1738663007971542225",
+      "seller": "MIGU MALL.",
+      "sold": 22218,
+      "total": 66752,
       "growth": null,
       "comm": 0.0,
-      "videos": 0,
-      "creators": 0
+      "videos": 2,
+      "creators": 2
     },
     {
       "id": "1737199627087414999",
@@ -138,12 +143,25 @@
       "img": "https://cdn.tabcut.com/dataservice/media/item/1737199627087414999/17371996270874149990.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1737199627087414999",
       "seller": "EVE’S CORPORATION",
-      "sold": 144,
-      "total": 8563,
-      "growth": 10.8,
+      "sold": 157,
+      "total": 8720,
+      "growth": 9.0,
       "comm": 0.0,
-      "videos": 31,
+      "videos": 32,
       "creators": 21
+    },
+    {
+      "id": "1736081392812590877",
+      "title": "น้ำพริกอามีนา น้ำพริกปลาจิ้งจั้งสูตรโบราณ 230 กรัม. พร้อมส่ว",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1736081392812590877/17360813928125908770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1736081392812590877",
+      "seller": "อามีนา บริษัท แบรนด์ DEENA",
+      "sold": 80,
+      "total": 496,
+      "growth": -14.0,
+      "comm": 0.0,
+      "videos": 0,
+      "creators": 0
     }
   ]
 }
