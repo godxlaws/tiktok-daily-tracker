@@ -1,141 +1,145 @@
 {
-  "updated": "10/12/2026 16:14",
-  "date": "2026-12-10",
+  "updated": "11/12/2026 17:48",
+  "date": "2026-12-11",
   "viral": [
+    {
+      "id": "1732756886514664689",
+      "title": "แบรนด์ เจนยูโปร 50 ml.X8 ขวด (แพ็ค)",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732756886514664689/17327568865146646890.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732756886514664689",
+      "sold1d": 418,
+      "sold3d": 418,
+      "growth": 3.0
+    },
+    {
+      "id": "1732628962201863435",
+      "title": "ชุดนอนเซ็กซี่ ชุดชั้นในเซ็กซี่ ลูกไม้เปิดเซ็กซี่ เย้ายวนใจ ข",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732628962201863435/17326289622018634350.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732628962201863435",
+      "sold1d": 418,
+      "sold3d": 418,
+      "growth": 3.0
+    },
+    {
+      "id": "1732628479514215581",
+      "title": "กระเป๋าน้ำร้อนไฟฟ้า รุ่นถอดซักได้นุ่ม กระเป๋าน้ำร้อนไฟฟ้า สอ",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732628479514215581/17326284795142155810.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732628479514215581",
+      "sold1d": 173,
+      "sold3d": 173,
+      "growth": 3.0
+    }
+  ],
+  "stable": [
+    {
+      "id": "1732700530514560795",
+      "title": "Moki Tofu เต้าหู้ พร้อมส่ง รสดั้งเดิม เห็ดหอม งาดำ สาหร่าย 1",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732700530514560795/17327005305145607950.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732700530514560795",
+      "sold1d": 26,
+      "sold3d": 471,
+      "growth": 0.17
+    },
+    {
+      "id": "1732592025044747687",
+      "title": "กางเกงกีฬาขาสั้น ผู้หญิง พลัสไซส์ ดีไซน์หรูหรา 36315 ไร้ตะเข",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732592025044747687/17325920250447476870.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732592025044747687",
+      "sold1d": 62,
+      "sold3d": 118,
+      "growth": 1.58
+    },
     {
       "id": "1732656456749581353",
       "title": "HAOWU [เซ็ต3ตัว] ชุดชั้นในไร้โครง ฟองน้ำนุ่ม ใส่สบาย เก็บเนื",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1732656456749581353/17326564567495813530.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1732656456749581353",
-      "sold1d": 290,
-      "sold3d": 290,
-      "growth": 3.0
+      "sold1d": 9,
+      "sold3d": 299,
+      "growth": 0.09
     },
     {
       "id": "1732642762706552594",
       "title": "ชุดดูแลสุขภาพช่องปาก 6 ชิ้น แปรงขัดซอกฟัน น้ำยาบ้วนปาก 0% แอ",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1732642762706552594/17326427627065525940.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1732642762706552594",
-      "sold1d": 147,
-      "sold3d": 147,
-      "growth": 3.0
-    },
-    {
-      "id": "1732686301703604203",
-      "title": "ไฟพลังงานแสงอาทิตย์ฟลามิงโกสีชมพู, กลางแจ้ง, กันน้ำ, โคมไฟพื",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732686301703604203/17326863017036042030.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732686301703604203",
-      "sold1d": 259,
-      "sold3d": 259,
-      "growth": 3.0
+      "sold1d": 28,
+      "sold3d": 175,
+      "growth": 0.48
     }
   ],
-  "stable": [
+  "peak": [
     {
       "id": "1732630418761286837",
       "title": "Atipa - Snap Signature Cardigan เสื้อคาร์ดิแกนดีเทลกระดุม AT",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1732630418761286837/17326304187612868370.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1732630418761286837",
-      "sold1d": 960,
-      "sold3d": 1391,
-      "growth": 2.07
-    },
-    {
-      "id": "1732715304290256716",
-      "title": "สินค้ารับประกัน1ปีCTSKK TX-12 มีดตัดอ้อย มีดตัดอ้อยเหล็กแมงก",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732715304290256716/17327153042902567160.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732715304290256716",
-      "sold1d": 10,
-      "sold3d": 615,
-      "growth": 0.05
-    },
-    {
-      "id": "1732638749851354477",
-      "title": "กระดุมเสื้อคลุม 50 ชิ้น ทรงกลม ทำจากโลหะผสมเงา สไตล์วินเทจ เ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732638749851354477/17326387498513544770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732638749851354477",
-      "sold1d": 15,
-      "sold3d": 410,
-      "growth": 0.11
-    },
-    {
-      "id": "1732579006105945095",
-      "title": "กล่องไฟ CDI 4ขา/5ขา เเต่งเเรง ปรับได้ 12V ใส่รถมอเตอร์ไซค์ทุ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732579006105945095/17325790061059450950.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732579006105945095",
-      "sold1d": 31,
-      "sold3d": 279,
-      "growth": 0.33
-    }
-  ],
-  "peak": [
-    {
-      "id": "1732656388891772867",
-      "title": "ยกกล่อง เยลลี่มาร์เมลโล่ ซูซิปลาแซลมอน โอมากาเสะ แซลมอนซูซิแ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732656388891772867/17326563888917728670.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732656388891772867",
-      "sold1d": 96,
-      "sold3d": 376,
-      "growth": 0.77
+      "sold1d": 809,
+      "sold3d": 2200,
+      "growth": 1.1
     },
     {
       "id": "1732630174345299018",
       "title": "【รุ่นขายดี】BMCITYBM รองเท้าแตะ Flight Feather Eva รองเท้าแตะ",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1732630174345299018/17326301743452990180.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1732630174345299018",
-      "sold1d": 85,
-      "sold3d": 408,
-      "growth": 0.62
-    },
-    {
-      "id": "1732570865559963640",
-      "title": "จากแบน มัดยาง 25มัด กระบี่  ไม่มีสาร ห่ออาหาร",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1732570865559963640/17325708655599636400.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1732570865559963640",
-      "sold1d": 81,
-      "sold3d": 314,
-      "growth": 0.77
+      "sold1d": 52,
+      "sold3d": 460,
+      "growth": 0.34
     }
   ],
   "top5": [
-    {
-      "id": "1736660403858539910",
-      "title": "สครับวีไวท์(ไซด์ใหญ่) 500 กรัม",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1736660403858539910/17366604038585399100.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1736660403858539910",
-      "seller": "CEO V WHITE",
-      "sold": 241,
-      "total": 24530,
-      "growth": 15.9,
-      "comm": 0.0,
-      "videos": 176,
-      "creators": 76
-    },
     {
       "id": "1738382875272054479",
       "title": "YERPALL Set ตัดเม็ดสี (เซรั่มสตอ 1 + เซรั่มสตอขาว 1)",
       "img": "https://cdn.tabcut.com/dataservice/media/item/1738382875272054479/17383828752720544790.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1738382875272054479",
       "seller": "YerpallThailand",
-      "sold": 210,
-      "total": 4768,
-      "growth": 90.9,
+      "sold": 259,
+      "total": 5027,
+      "growth": 23.3,
       "comm": 0.0,
-      "videos": 32,
-      "creators": 23
+      "videos": 35,
+      "creators": 26
     },
     {
-      "id": "1738663007971542225",
-      "title": "MIGU【ของขวัญฟรี】SUB สายชาร์จ",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1738663007971542225/17386630079715422250.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1738663007971542225",
-      "seller": "MIGU MALL.",
-      "sold": 22218,
-      "total": 66752,
+      "id": "1735783814374917665",
+      "title": "ตะกร้ารวมโปรเวียดนาม โดสฟ้า หยดเหลือง (กดดูตัวเลือก มีหลายตั",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1735783814374917665/17357838143749176650.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1735783814374917665",
+      "seller": "Nc store98",
+      "sold": 255,
+      "total": 28176,
+      "growth": 93.2,
+      "comm": 8.0,
+      "videos": 24,
+      "creators": 13
+    },
+    {
+      "id": "1732183036907586914",
+      "title": "สครับบำรุง JASMALI ULTRA MOISTURIZING BODY SCRUB ปริมาณ 300G",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1732183036907586914/17321830369075869140.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1732183036907586914",
+      "seller": "JASMALI",
+      "sold": 328,
+      "total": 194211,
       "growth": null,
-      "comm": 0.0,
-      "videos": 2,
-      "creators": 2
+      "comm": 25.0,
+      "videos": 656,
+      "creators": 395
+    },
+    {
+      "id": "1736660403858539910",
+      "title": "สครับวีไวท์(ไซด์ใหญ่) 500 กรัม",
+      "img": "https://cdn.tabcut.com/dataservice/media/item/1736660403858539910/17366604038585399100.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
+      "link": "https://www.tiktok.com/view/product/1736660403858539910",
+      "seller": "CEO V WHITE",
+      "sold": 212,
+      "total": 24742,
+      "growth": -12.0,
+      "comm": 10.0,
+      "videos": 179,
+      "creators": 77
     },
     {
       "id": "1737199627087414999",
@@ -143,25 +147,12 @@
       "img": "https://cdn.tabcut.com/dataservice/media/item/1737199627087414999/17371996270874149990.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
       "link": "https://www.tiktok.com/view/product/1737199627087414999",
       "seller": "EVE’S CORPORATION",
-      "sold": 157,
-      "total": 8720,
-      "growth": 9.0,
+      "sold": 194,
+      "total": 8914,
+      "growth": 23.6,
       "comm": 0.0,
-      "videos": 32,
+      "videos": 33,
       "creators": 21
-    },
-    {
-      "id": "1736081392812590877",
-      "title": "น้ำพริกอามีนา น้ำพริกปลาจิ้งจั้งสูตรโบราณ 230 กรัม. พร้อมส่ว",
-      "img": "https://cdn.tabcut.com/dataservice/media/item/1736081392812590877/17360813928125908770.webp?x-oss-process=image/resize,w_246,h_246/format,webp",
-      "link": "https://www.tiktok.com/view/product/1736081392812590877",
-      "seller": "อามีนา บริษัท แบรนด์ DEENA",
-      "sold": 80,
-      "total": 496,
-      "growth": -14.0,
-      "comm": 0.0,
-      "videos": 0,
-      "creators": 0
     }
   ]
 }
